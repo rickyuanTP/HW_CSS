@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+
+<html lang="zh-TW">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="web_standard" name="shell-type" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <style>
+    @layer base {
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        overscroll-behavior: none;
+      }
+
+      main>:first-child {
+        margin-top: 0 !important;
+      }
+
+      main>:last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script
+    id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-tint": "#446557", "surface": "#f1fcf5", "on-error-container": "#93000a", "secondary-fixed-dim": "#ffb59c", "inverse-surface": "#28332e", "inverse-primary": "#aacfbe", "on-primary-fixed": "#002116", "primary-fixed-dim": "#aacfbe", "on-background": "#141e1a", "on-tertiary-container": "#b2b9b5", "error": "#ba1a1a", "primary-fixed": "#c6ebd9", "on-primary": "#ffffff", "on-tertiary-fixed": "#161d1a", "primary-container": "#2e4f42", "on-secondary-fixed-variant": "#763219", "secondary": "#94492e", "inverse-on-surface": "#e8f3ed", "on-primary-container": "#9cc0af", "tertiary-fixed-dim": "#c1c8c3", "surface-container-low": "#ebf6f0", "background": "#f1fcf5", "secondary-container": "#fd9e7c", "surface-variant": "#dae5df", "error-container": "#ffdad6", "on-tertiary": "#ffffff", "surface-container-highest": "#dae5df", "on-primary-fixed-variant": "#2c4d40", "tertiary-container": "#434a47", "on-tertiary-fixed-variant": "#414845", "primary": "#17382c", "outline-variant": "#c1c8c3", "surface-container-high": "#dfebe4", "surface-dim": "#d1ddd6", "surface-container": "#e5f1ea", "on-secondary-container": "#77331a", "on-secondary-fixed": "#390c00", "tertiary": "#2d3430", "on-secondary": "#ffffff", "surface-bright": "#f1fcf5", "surface-container-lowest": "#ffffff", "on-error": "#ffffff", "tertiary-fixed": "#dde4df", "outline": "#717974", "on-surface-variant": "#414844", "secondary-fixed": "#ffdbcf", "on-surface": "#141e1a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin-mobile": "1.25rem", "gutter-mobile": "1rem", "gutter": "2rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-lg": "1.75rem", "margin": "3.5rem", "space-xl": "3rem", "space-md": "1rem" }, "fontFamily": { "headline-md": ["Playfair Display"], "body-md": ["Plus Jakarta Sans"], "headline-lg": ["Playfair Display"], "label-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-md-mobile": ["Playfair Display"], "label-lg": ["Plus Jakarta Sans"], "display-lg-mobile": ["Playfair Display"], "display-lg": ["Playfair Display"], "headline-sm": ["Playfair Display"], "headline-lg-mobile": ["Playfair Display"] }, "fontSize": { "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "body-md": ["16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }], "body-sm": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }], "body-lg": ["18px", { "lineHeight": "30px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }], "headline-md-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }], "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }], "headline-sm": ["22px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "0em", "fontWeight": "400" }] } } } };</script>
+</head>
+
+<body class="bg-surface font-body-md text-body-md text-on-surface antialiased">
+  <header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+    <div class="w-full bg-surface-container-high py-2 px-margin-mobile md:px-margin text-center"><a
+        class="font-label-md text-label-md text-primary hover:text-surface-tint transition-colors inline-flex items-center justify-center gap-space-xs"
+        data-path="mindfulness" href="#"><span class="material-symbols-outlined text-[16px]">spa</span><span>春季煥新專刊已上線 —
+          探索精選靜心與正念練習</span><span class="material-symbols-outlined text-[14px]">arrow_forward</span></a></div>
+    <div class="h-20 max-w-[1320px] mx-auto px-margin-mobile md:px-margin flex items-center justify-between gap-gutter">
+      <div class="flex items-center gap-space-md shrink-0"><img alt="Aura Wellness Logo"
+          class="h-8 w-auto object-contain"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKzUBRReimlAYfvGFderalpL8_74ovo9uUBTuZkXECCFx7WvlObTn_ojKnmyGj2U5Y1ZoSbS2fhGDzEUIRmwaysI3VHJoT83Td8BMpKN3AaA1XfQgxdUdSAfhJdXOYq84KG-2nKyo-HidXGyjvGmiMrzDmvM81i9NM9LG0Upn6u3UlvUsEVnN2C-RtKR-wb21AUIr6yMAMhDt8v_ZeJQCZGmEUw5eJfiT-Zk31zYr4" />
+        <div class="flex flex-col"><span
+            class="font-headline-sm text-headline-sm font-semibold tracking-tight text-primary leading-none">AURA</span><span
+            class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase mt-0.5">身心整合生活與正念健康</span>
+        </div>
+      </div>
+      <nav class="hidden xl:flex items-center gap-space-sm"
+        data-active-classes="bg-surface-container-high text-primary font-semibold rounded-lg"><a
+          class="px-3 py-2 font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors"
+          data-path="mindfulness" href="../code.html">正念心性</a><a
+          class="px-3 py-2 font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors"
+          data-path="nutrition" href="../nourish_kitchen_hub_2/code.html">全植物營養</a><a
+          class="px-3 py-2 font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors"
+          data-path="movement" href="#">體感流動</a><a
+          class="px-3 py-2 font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors"
+          data-path="sleep-and-rest" href="#">深度睡眠</a><a
+          class="px-3 py-2 font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors"
+          data-path="longevity" href="#">長壽科學</a><a aria-current="page"
+          class="px-3 py-2 transition-colors bg-surface-container-high text-primary font-semibold rounded-lg"
+          data-path="audio-and-guides" href="../audio_guided_sanctuary_2/code.html">音頻與導引</a><a
+          class="px-3 py-2 font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors"
+          data-path="saved-articles" href="../in_depth_article_the_art_of_slow_mornings_2/code.html">已典藏文章</a></nav>
+      <div class="flex items-center gap-space-md shrink-0">
+        <div class="relative hidden sm:block w-48 lg:w-60"><span
+            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span><input
+            class="w-full pl-9 pr-3 py-1.5 rounded-full bg-surface-container-lowest font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface shadow-[0_1px_4px_rgba(0,0,0,0.03)] transition-all"
+            placeholder="搜尋儀式、文章..." type="text" /></div><a aria-label="已儲存的書籤"
+          class="p-2 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors"
+          data-path="saved-articles" href="#"><span class="material-symbols-outlined">bookmark</span></a>
+        <div class="flex items-center gap-space-xs"><img alt="個人檔案" class="w-8 h-8 rounded-full object-cover"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuACdbysVG5oK43P1RikSyd8zmcRTbzJN6DwuwLYmzaAWzD6FUhSk8nizqvYCJFPGsyYoFGDIM2Pz_oK86Ci5pIKvmegoNuC8qfFX58XopcJ7OFkt_UIypnr6fujOk3x_qlzJFd4th_c_gQHmPQB7C8OqvfnMNZlAO-lrtGroxnI2F0zjmjDtTvoNKbP7m8Y3I-aNVj2l-4mRT4q-nFiw7veSntnG2mT_8gT353eKlDp" />
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="w-full pt-28 bg-surface">
+    <div class="flex flex-col w-full">
+      <div class="max-w-[1320px] mx-auto px-margin-mobile md:px-margin w-full pb-32">
+        <!-- Editorial Overline & Title Area -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-8 pt-2">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-2 h-2 rounded-full bg-secondary inline-block animate-pulse"></span>
+              <span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">靜修音頻典藏 //
+                第九卷</span>
+            </div>
+            <h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">聲音與呼吸靜修所</h1>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-1">以聲波療癒、體感頻率與生物導引呼吸儀式，深層調降自律神經張力。
+            </p>
+          </div>
+          <!-- Weekly Mindful Minutes Counter Widget -->
+          <div
+            class="bg-surface-container-low p-4 rounded-xl shadow-sm flex items-center gap-space-md self-start md:self-auto min-w-[280px]">
+            <div class="relative w-12 h-12 flex items-center justify-center shrink-0">
+              <svg class="w-12 h-12 -rotate-90" viewbox="0 0 48 48">
+                <circle class="stroke-surface-variant fill-none" cx="24" cy="24" r="20" stroke-width="3"></circle>
+                <circle class="stroke-secondary fill-none" cx="24" cy="24" r="20" stroke-dasharray="125.6"
+                  stroke-dashoffset="37.68" stroke-linecap="round" stroke-width="3"></circle>
+              </svg>
+              <span class="material-symbols-outlined text-secondary absolute text-[20px]"
+                style="font-variation-settings: 'FILL' 1;">self_improvement</span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-baseline justify-between">
+                <span class="font-headline-sm text-headline-sm text-primary leading-tight">84 <span
+                    class="font-label-sm text-label-sm font-normal text-on-surface-variant">/ 120 分鐘</span></span>
+                <span class="font-label-sm text-label-sm font-semibold text-secondary">達成率 70%</span>
+              </div>
+              <p class="font-body-sm text-body-sm text-on-surface-variant truncate">每週正念時間：84 / 120 分鐘 (達成率 70%)</p>
+            </div>
+            <button
+              class="p-2 rounded-lg bg-surface-container-high hover:bg-surface-container text-primary transition-colors"
+              id="reflection-open-btn" title="靜修簡短省思筆記">
+              <span class="material-symbols-outlined text-[18px]">edit_note</span>
+            </button>
+          </div>
+        </div>
+        <!-- 1. Featured Daily Guided Session Banner -->
+        <div class="relative w-full rounded-xl bg-primary text-on-primary overflow-hidden shadow-xl mb-12">
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-primary via-primary/95 to-primary-container/80 z-10 pointer-events-none">
+          </div>
+          <!-- Background Ambient Artwork -->
+          <div
+            class="absolute right-0 top-0 bottom-0 w-full lg:w-2/3 h-full bg-cover bg-center opacity-30 mix-blend-screen"
+            data-alt="空靈的植物薄霧與深松針，柔和金色微光穿透翠綠苔蘚，極簡養生美學，低調電影色調。"
+            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuByPIDHHEtxaGCitji3qmIclalPdyhbIwZLrAmdvHL4OGhJSBFlLVD6ydbnBYlibD_0RKa3hiQAxyFvMkY0-2Z8QwuPzatEb04IZ0uIGxL1T6FvswOm0kqk5_LhD7dQj8W9Iggim5T6K9QkpKwgpCh_hx6zrMqOsHO3X1X7zx0DZK2ygj0VTExMqUC0iVkInwv8Rj6271qHfIv0IUn-XKEA6P9nM38mrmZSzSy8iwKo')">
+          </div>
+          <div
+            class="relative z-20 p-6 md:p-10 lg:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+            <!-- Content Left -->
+            <div class="max-w-2xl space-y-4">
+              <div class="flex flex-wrap items-center gap-2">
+                <span
+                  class="px-2.5 py-1 rounded-full bg-surface-tint/40 text-primary-fixed font-label-sm text-label-sm uppercase tracking-wider backdrop-blur-md">精選晚間練習</span>
+                <span
+                  class="px-2.5 py-1 rounded-full bg-secondary/30 text-secondary-fixed font-label-sm text-label-sm backdrop-blur-md flex items-center gap-1">
+                  <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed animate-ping"></span> 即時生理反饋同步
+                </span>
+              </div>
+              <h2 class="font-headline-lg text-headline-lg text-on-primary leading-tight">夜間迷走神經重置與松果體放鬆</h2>
+              <p class="font-body-md text-body-md text-surface-variant max-w-xl">
+                引導式軀體沉浸體驗，運用 0.1Hz 相干呼吸節奏、溫和喉部哼鳴與低頻次重音共振，啟動深層身心寧靜信號。
+              </p>
+              <div class="flex flex-wrap items-center gap-6 pt-2">
+                <div class="flex items-center gap-3">
+                  <img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="Tara Chen 博士肖像，沉靜目光，溫暖自然光線與亞麻服飾。"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1wPoWliwZk-XCZqBZHo92f-wOKwSpV2xwN4A3Ha16AQ0FXEYc1yMHtyO4SF4OUKMJvDPpFX56euPIWjEfFwA77-M_bFwNerJ1_CLKA5qR4Dho8Gr-mwhSTE5TP7yLbFCBvOuIqQGuemMvyXAuhHQj_Qmu513ZzVXie6TmqJPIavcdRbFwXe-ZhlGMqjYvXdlynKb960S0222F6BRU76qC14_RSrS_fV0bpgml-vuJ" />
+                  <div>
+                    <p class="font-label-md text-label-md text-on-primary">陳博士 (Dr. Tara Chen)</p>
+                    <p class="font-label-sm text-label-sm text-on-primary-container">軀體神經治療學家</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-4 text-on-primary-container font-label-sm text-label-sm">
+                  <span class="flex items-center gap-1"><span
+                      class="material-symbols-outlined text-[18px]">schedule</span> 18 分鐘</span>
+                  <span class="flex items-center gap-1"><span
+                      class="material-symbols-outlined text-[18px]">graphic_eq</span> 432 Hz 索爾菲吉奧頻率</span>
+                  <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">group</span>
+                    1.48 萬次收聽</span>
+                </div>
+              </div>
+              <!-- Ambient Mixer Underneath -->
+              <div class="pt-4">
+                <span
+                  class="font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container block mb-2">疊加氛圍環境音效</span>
+                <div class="flex flex-wrap gap-2" id="ambient-selector">
+                  <button
+                    class="ambient-pill px-3 py-1.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm flex items-center gap-1.5 hover:bg-surface-tint transition-all"
+                    data-sound="雪松微雨">
+                    <span class="material-symbols-outlined text-[15px]">water_drop</span> 雪松微雨
+                  </button>
+                  <button
+                    class="ambient-pill px-3 py-1.5 rounded-full bg-primary-container/60 text-surface-variant font-label-sm text-label-sm flex items-center gap-1.5 hover:bg-surface-tint transition-all"
+                    data-sound="西藏頌缽">
+                    <span class="material-symbols-outlined text-[15px]">radio_button_checked</span> 西藏頌缽
+                  </button>
+                  <button
+                    class="ambient-pill px-3 py-1.5 rounded-full bg-primary-container/60 text-surface-variant font-label-sm text-label-sm flex items-center gap-1.5 hover:bg-surface-tint transition-all"
+                    data-sound="528Hz 療癒頻率">
+                    <span class="material-symbols-outlined text-[15px]">waves</span> 528Hz 療癒頻率
+                  </button>
+                  <button
+                    class="ambient-pill px-3 py-1.5 rounded-full bg-primary-container/60 text-surface-variant font-label-sm text-label-sm flex items-center gap-1.5 hover:bg-surface-tint transition-all"
+                    data-sound="靜默">
+                    <span class="material-symbols-outlined text-[15px]">volume_off</span> 靜默
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- Waveform & Hero Play Action -->
+            <div
+              class="w-full lg:w-80 flex flex-col items-center bg-primary-container/40 backdrop-blur-md p-6 rounded-xl shadow-inner">
+              <!-- Animated / Styled Audio Waveform -->
+              <div class="w-full h-16 flex items-center justify-between gap-1 px-2 mb-6">
+                <span class="w-1 bg-secondary rounded-full h-4 animate-pulse"></span>
+                <span class="w-1 bg-secondary rounded-full h-8"></span>
+                <span class="w-1 bg-secondary-fixed rounded-full h-12 animate-pulse"></span>
+                <span class="w-1 bg-secondary rounded-full h-6"></span>
+                <span class="w-1 bg-secondary rounded-full h-14 animate-pulse"></span>
+                <span class="w-1 bg-secondary-fixed rounded-full h-10"></span>
+                <span class="w-1 bg-secondary rounded-full h-7 animate-pulse"></span>
+                <span class="w-1 bg-secondary-fixed rounded-full h-16"></span>
+                <span class="w-1 bg-secondary rounded-full h-11 animate-pulse"></span>
+                <span class="w-1 bg-secondary rounded-full h-6"></span>
+                <span class="w-1 bg-secondary-fixed rounded-full h-14 animate-pulse"></span>
+                <span class="w-1 bg-secondary rounded-full h-8"></span>
+                <span class="w-1 bg-secondary rounded-full h-4 animate-pulse"></span>
+                <span class="w-1 bg-secondary-fixed rounded-full h-10"></span>
+                <span class="w-1 bg-secondary rounded-full h-5 animate-pulse"></span>
+                <span class="w-1 bg-secondary rounded-full h-8"></span>
+              </div>
+              <!-- Hero Play Trigger Button -->
+              <button
+                class="w-16 h-16 rounded-full bg-secondary-container text-on-secondary-container hover:bg-secondary hover:text-on-secondary flex items-center justify-center shadow-lg transition-transform active:scale-95 group mb-3"
+                id="play-hero-track">
+                <span class="material-symbols-outlined text-[36px] group-hover:scale-105 transition-transform"
+                  style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+              </button>
+              <span class="font-label-md text-label-md text-on-primary">開始練習</span>
+              <span class="font-body-sm text-body-sm text-on-primary-container mt-0.5">18 分鐘 • 高解析純淨音質</span>
+            </div>
+          </div>
+        </div>
+        <!-- Quick Journal Reflection Collapsible Note Modal / Inline Panel -->
+        <div class="hidden mb-12 bg-surface-container-lowest p-6 rounded-xl shadow-md transition-all"
+          id="reflection-panel">
+          <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-secondary">spa</span>
+              <h3 class="font-headline-sm text-headline-sm text-primary">靜修微省思筆記</h3>
+            </div>
+            <button class="p-1 rounded-full text-outline hover:text-on-surface" id="reflection-close-btn">
+              <span class="material-symbols-outlined text-[20px]">close</span>
+            </button>
+          </div>
+          <p class="font-body-sm text-body-sm text-on-surface-variant mb-3">
+            今日冥想提問：<em>今天你的呼吸在哪個時刻感到短促或緊繃？當你嘗試放鬆鎖骨與雙肩時，身體產生了什麼變化？</em></p>
+          <textarea
+            class="w-full p-3 rounded-lg bg-surface font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-low"
+            id="reflection-textarea" placeholder="記錄細微的身體覺知、心率變化或靈性澄澈的感受..." rows="2"></textarea>
+          <div class="flex justify-end gap-2 mt-3">
+            <button
+              class="px-4 py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-surface-tint transition-all"
+              id="reflection-save-btn">儲存至靜修日誌</button>
+          </div>
+        </div>
+        <!-- 2. Interactive Filter & Tab Bar -->
+        <div class="flex flex-col gap-4 mb-8">
+          <!-- Main Category Tabs -->
+          <div class="flex items-center justify-between overflow-x-auto pb-1 no-scrollbar gap-2">
+            <div class="flex items-center gap-2 shrink-0" id="category-pills">
+              <button
+                class="category-btn px-4 py-2 rounded-full font-label-md text-label-md bg-primary text-on-primary transition-all"
+                data-cat="all">全部練習</button>
+              <button
+                class="category-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-all"
+                data-cat="breathwork">呼吸法</button>
+              <button
+                class="category-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-all"
+                data-cat="sleep">深眠引導</button>
+              <button
+                class="category-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-all"
+                data-cat="somatic">體感釋放</button>
+              <button
+                class="category-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-all"
+                data-cat="soundbath">聲波浴</button>
+              <button
+                class="category-btn px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-all"
+                data-cat="energizer">晨間喚醒</button>
+            </div>
+          </div>
+          <!-- Secondary Refinements (Durations & Mentors) -->
+          <div
+            class="flex flex-wrap items-center justify-between gap-4 p-3 bg-surface-container-lowest rounded-xl shadow-sm">
+            <div class="flex items-center gap-2">
+              <span class="font-label-sm text-label-sm uppercase tracking-wider text-outline px-1">時長：</span>
+              <div class="flex items-center gap-1.5" id="duration-filters">
+                <button
+                  class="dur-pill px-2.5 py-1 rounded-md bg-surface-container text-primary font-label-sm text-label-sm font-semibold"
+                  data-dur="all">不限</button>
+                <button
+                  class="dur-pill px-2.5 py-1 rounded-md text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm"
+                  data-dur="short">5–10 分鐘</button>
+                <button
+                  class="dur-pill px-2.5 py-1 rounded-md text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm"
+                  data-dur="medium">10–20 分鐘</button>
+                <button
+                  class="dur-pill px-2.5 py-1 rounded-md text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm"
+                  data-dur="long">30+ 分鐘</button>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="flex items-center gap-2">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">導師：</span>
+                <select
+                  class="bg-surface-container-low text-on-surface font-label-sm text-label-sm py-1.5 px-3 rounded-lg focus:outline-none">
+                  <option>全體導師</option>
+                  <option>陳博士 (Dr. Tara Chen)</option>
+                  <option>朱利安 (Julian K. Vance)</option>
+                  <option>艾蓮娜 (Elena Rostova)</option>
+                  <option>馬克 (Marc Thorne)</option>
+                </select>
+              </div>
+              <div class="flex items-center gap-1 text-on-surface-variant">
+                <button class="p-1.5 rounded-lg bg-surface-container text-primary hover:bg-surface-container-high"
+                  title="網格檢視">
+                  <span class="material-symbols-outlined text-[18px]">grid_view</span>
+                </button>
+                <button class="p-1.5 rounded-lg text-outline hover:text-on-surface hover:bg-surface-container"
+                  title="列表檢視">
+                  <span class="material-symbols-outlined text-[18px]">view_list</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- 3. Audio Series & Tracks Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16" id="audio-grid">
+          <!-- Track Card 1 -->
+          <div
+            class="audio-card group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+            data-category="breathwork" data-duration="short" data-img="placeholder" data-instructor="朱利安 (Julian Vance)"
+            data-length="5 分鐘" data-title="急性壓力箱式呼吸">
+            <div>
+              <!-- Thumbnail Container -->
+              <div class="relative aspect-[16/10] overflow-hidden bg-surface-container">
+                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="極簡石座與光滑河石，深苔蘚綠色調，寧靜祥和的微距攝影。"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJgCLLx2REpuKDXxnxD2J65WRZm76ss6xpeoyikckrm8eVVugyuDErkCBqMhlHqVkThzfx0hNRaPRuTOi_kUMwZGRRA5ixebOcTYmX5nPEw5a-Q0k4ldur4yDXFVx0rcxbPYhYV9RyACXQaePl8esvS4bO8FgH1kh6b5CfzPAxoTkNX56J2GMHxFMO9yT1PeeSGUbZU0nzTN97HY2FBDbBV8CfIquWf1pRsST2dP58" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent"></div>
+                <div class="absolute top-3 left-3 flex gap-2">
+                  <span
+                    class="px-2.5 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold">呼吸法</span>
+                  <span
+                    class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">基礎入門</span>
+                </div>
+                <button
+                  class="bookmark-btn absolute top-3 right-3 p-1.5 rounded-full bg-surface-container-lowest/80 text-on-surface-variant hover:text-secondary backdrop-blur-sm transition-colors"
+                  title="典藏">
+                  <span class="material-symbols-outlined text-[18px]">bookmark</span>
+                </button>
+                <span
+                  class="absolute bottom-3 right-3 px-2 py-0.5 rounded-md bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-label-sm backdrop-blur-sm flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[14px]">timer</span> 5 分鐘
+                </span>
+                <!-- Quick Play Overlay Button -->
+                <button
+                  class="track-play-btn absolute bottom-3 left-3 w-10 h-10 rounded-full bg-primary text-on-primary hover:bg-surface-tint flex items-center justify-center shadow-md active:scale-95 transition-all">
+                  <span class="material-symbols-outlined text-[20px]"
+                    style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                </button>
+              </div>
+              <!-- Card Content Body -->
+              <div class="p-5">
+                <h3
+                  class="font-headline-sm text-headline-sm text-primary group-hover:text-surface-tint transition-colors mb-2">
+                  急性壓力箱式呼吸</h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">勻稱的 4-4-4-4
+                  秒四角循環呼吸法，快速調節皮質醇釋放，即刻中斷緊繃與戰或逃焦慮反應。</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-0 flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <img class="w-7 h-7 rounded-full object-cover" data-alt="Julian Vance 導師肖像，晨光微曦與大地色背景。"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCwBBny-B6fUu-q4d2qBbKctk02IM2G95uNCDKiTmY7lGyi18zobVghSWKNs_8R0kRd54l29JU1ZiaHF2ufKcszxQRyS-eHAbWAQ_cvrpEjltX1yJoLAktZ4elnIwAxqJ-KgUBtM8_-E0VWbhc-ysk9JsSv0phMSYzIwyK4a1dhktr7aXYtGUgw3M6ndIXgkqpM2HV7j3gOh5cTm0MEnKwfJVueM0AYgaNPrsbKH2Z" />
+                <span class="font-label-sm text-label-sm text-on-surface">朱利安 (Julian K. Vance)</span>
+              </div>
+              <div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+                <span class="material-symbols-outlined text-[15px]">headphones</span> 2.24 萬
+              </div>
+            </div>
+          </div>
+          <!-- Track Card 2 -->
+          <div
+            class="audio-card group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+            data-category="sleep" data-duration="long" data-img="placeholder" data-instructor="陳博士 (Dr. Tara Chen)"
+            data-length="35 分鐘" data-title="失眠深層 Delta 波睡眠導引">
+            <div>
+              <!-- Thumbnail Container -->
+              <div class="relative aspect-[16/10] overflow-hidden bg-surface-container">
+                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="午夜藍天鵝絨夜空與寂靜山水倒影，寧靜深邃的助眠氛圍。"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV_JWohKiMOny_Z75GRERj6nNSyKOmSzknryYan_SNXKqbwgpxmgOmwx1i3NpOyAFFPyPsQIS7_KnPdsLFeEhEwvuCBYcOJS_y_15qZ260qYAjX3jHkXFiaONqGrEs6pau-XYoln4iyrlYnI_oLrjNQ0UNuNdJaUDZzLpkjbKAW7NsC7cYHHLaSWpPMXIlbAjtkiGc43UuBCgAuVOLmOO2oiSu-bRysYshUkaFr0f7" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent"></div>
+                <div class="absolute top-3 left-3 flex gap-2">
+                  <span
+                    class="px-2.5 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold">深眠引導</span>
+                  <span
+                    class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">非睡眠深層休息
+                    (NSDR)</span>
+                </div>
+                <button
+                  class="bookmark-btn absolute top-3 right-3 p-1.5 rounded-full bg-surface-container-lowest/80 text-on-surface-variant hover:text-secondary backdrop-blur-sm transition-colors"
+                  title="典藏">
+                  <span class="material-symbols-outlined text-[18px]">bookmark</span>
+                </button>
+                <span
+                  class="absolute bottom-3 right-3 px-2 py-0.5 rounded-md bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-label-sm backdrop-blur-sm flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[14px]">timer</span> 35 分鐘
+                </span>
+                <button
+                  class="track-play-btn absolute bottom-3 left-3 w-10 h-10 rounded-full bg-primary text-on-primary hover:bg-surface-tint flex items-center justify-center shadow-md active:scale-95 transition-all">
+                  <span class="material-symbols-outlined text-[20px]"
+                    style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                </button>
+              </div>
+              <div class="p-5">
+                <h3
+                  class="font-headline-sm text-headline-sm text-primary group-hover:text-surface-tint transition-colors mb-2">
+                  失眠深層 Delta 波睡眠導引</h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">引導 61 處精準身體掃描，結合持續 2.5Hz
+                  雙耳搏動頻率，助大腦跳脫思緒反芻，平穩進入非快速動眼深度睡眠。</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-0 flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <img class="w-7 h-7 rounded-full object-cover" data-alt="Tara Chen 博士肖像，沉靜目光，溫暖自然光線與亞麻服飾。"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1raadSpsk3EzIz7V8I8Fk0VezvI4f-2cdQZpSjcS8Kp2JGHAopI3HhZvltqH-nthkYkDtSIFZT9XxZGN7qA16RW5Ea_u3za0Hlu_PzzvJaIkRpHWn0XTreMTVVPpag91D5_qZPq6AtSSw-2IHTyVPFfbvi3sqa4r8iEpUjx9Cx0LTH493T72x5B57rZfGf4v8-qLyjdrKol4E5G9cZerIBxp5BPHgJx8cn5I6pMR9" />
+                <span class="font-label-sm text-label-sm text-on-surface">陳博士 (Dr. Tara Chen)</span>
+              </div>
+              <div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+                <span class="material-symbols-outlined text-[15px]">headphones</span> 4.19 萬
+              </div>
+            </div>
+          </div>
+          <!-- Track Card 3 -->
+          <div
+            class="audio-card group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+            data-category="soundbath" data-duration="medium" data-img="placeholder"
+            data-instructor="艾蓮娜 (Elena Rostova)" data-length="20 分鐘" data-title="脈輪音叉冥想">
+            <div>
+              <!-- Thumbnail Container -->
+              <div class="relative aspect-[16/10] overflow-hidden bg-surface-container">
+                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="銅與水晶聲音療癒缽沐浴在夕陽餘暉中，溫暖木地板與靜謐沉思氛圍。"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbadfuW2RwiFcohUDHss4_wd0KckP17JUfLOWLdBdMyEajlfpdaoa1SkBEAgJsFAILgEgWgNurzOulVOH5YSljaP6ScLsSOFOlKrP5-yTrYBOauRQ34In9bH0GthFp4OuiwJR0WH6OUJnb4G58uWn-OuaMWVpb6YmL0w9-tMIkkk9HN6toALSKqQ6ZY6u9UEDGKqCInFCk-dIBxm5achZ7djLITG32I79zaoaxaj3l" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent"></div>
+                <div class="absolute top-3 left-3 flex gap-2">
+                  <span
+                    class="px-2.5 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold">聲波浴</span>
+                  <span
+                    class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">純粹聲學</span>
+                </div>
+                <button
+                  class="bookmark-btn absolute top-3 right-3 p-1.5 rounded-full bg-surface-container-lowest/80 text-on-surface-variant hover:text-secondary backdrop-blur-sm transition-colors"
+                  title="典藏">
+                  <span class="material-symbols-outlined text-[18px]">bookmark</span>
+                </button>
+                <span
+                  class="absolute bottom-3 right-3 px-2 py-0.5 rounded-md bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-label-sm backdrop-blur-sm flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[14px]">timer</span> 20 分鐘
+                </span>
+                <button
+                  class="track-play-btn absolute bottom-3 left-3 w-10 h-10 rounded-full bg-primary text-on-primary hover:bg-surface-tint flex items-center justify-center shadow-md active:scale-95 transition-all">
+                  <span class="material-symbols-outlined text-[20px]"
+                    style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                </button>
+              </div>
+              <div class="p-5">
+                <h3
+                  class="font-headline-sm text-headline-sm text-primary group-hover:text-surface-tint transition-colors mb-2">
+                  脈輪音叉冥想</h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">精準調諧於 128Hz 至 528Hz
+                  之間的加重醫用音叉，透過清澈諧波引導深層細胞共振與能量同調。</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-0 flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <img class="w-7 h-7 rounded-full object-cover" data-alt="聲音療癒藝術家 Elena Rostova 溫暖肖像。"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHa-rI1ZwNQTETTaTvBef9Fo_J_DnXlT8QSoNXBFsrCbeGVgxC83RypNI1UG41GrKzykJcQ41wId-DBZfINjUS72oSPON9yg0MqoEiRwyh2cC74SvotIeRFrw0tPcKZUpBtFSnis7n7FcgzcTwgsvDzpo0SYTyzcEcpMSI6sSV4fcK3e4D1S9_vDa2F2is6x7w2fVMFzUNE3pbOU9sdtvh9cuPHq3wa-pi1AmcAdv1" />
+                <span class="font-label-sm text-label-sm text-on-surface">艾蓮娜 (Elena Rostova)</span>
+              </div>
+              <div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+                <span class="material-symbols-outlined text-[15px]">headphones</span> 1.91 萬
+              </div>
+            </div>
+          </div>
+          <!-- Track Card 4 -->
+          <div
+            class="audio-card group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+            data-category="energizer" data-duration="medium" data-img="placeholder" data-instructor="馬克 (Marc Thorne)"
+            data-length="12 分鐘" data-title="自然漫步冥想">
+            <div>
+              <!-- Thumbnail Container -->
+              <div class="relative aspect-[16/10] overflow-hidden bg-surface-container">
+                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="陽光透過古老蕨類林灑落，翠綠苔蘚與清晨露珠，靜謐步道。"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBABO8AHdhZnblb_08w0ivgDMOLmc_jdeiSdz-C_ikqASuVJVQEUILY4rxrgoWE02dntYr_u0702sNuHSgS20tLAvAJEbyL3TitTiOuW8Vbda1UWSt8r2PSrjUDlZR4uxGFdKojq6pbsaGseX0jLO-f3tYZhAstIbmpdIScbVagPwE76ratk4lPYVu1O3C38UyNhzA3PlhFr-bmRwJNUxfIbdqM8ConSqaRpY0O1gc" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent"></div>
+                <div class="absolute top-3 left-3 flex gap-2">
+                  <span
+                    class="px-2.5 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold">晨間喚醒</span>
+                  <span
+                    class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">動態體感</span>
+                </div>
+                <button
+                  class="bookmark-btn absolute top-3 right-3 p-1.5 rounded-full bg-surface-container-lowest/80 text-on-surface-variant hover:text-secondary backdrop-blur-sm transition-colors"
+                  title="典藏">
+                  <span class="material-symbols-outlined text-[18px]">bookmark</span>
+                </button>
+                <span
+                  class="absolute bottom-3 right-3 px-2 py-0.5 rounded-md bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-label-sm backdrop-blur-sm flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[14px]">timer</span> 12 分鐘
+                </span>
+                <button
+                  class="track-play-btn absolute bottom-3 left-3 w-10 h-10 rounded-full bg-primary text-on-primary hover:bg-surface-tint flex items-center justify-center shadow-md active:scale-95 transition-all">
+                  <span class="material-symbols-outlined text-[20px]"
+                    style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                </button>
+              </div>
+              <div class="p-5">
+                <h3
+                  class="font-headline-sm text-headline-sm text-primary group-hover:text-surface-tint transition-colors mb-2">
+                  自然漫步冥想</h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
+                  睜眼的動態感官練習，將步伐節奏與緩慢的腹式呼吸週期融合，同步拓寬聽覺地平線與空間感知。</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-0 flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <img class="w-7 h-7 rounded-full object-cover" data-alt="戶外與正念導師 Marc Thorne 肖像。"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkvD6NoN2jJ9KF5uko74SuoaLqlbVRiMw4zlIJVBMugzRpYumG7vEhxmGFKrUE7B799K7GFv6WSR1mM13X1DaGWI2ndcm0WECUdJjRIOrXlgEXpnS0peffboPw9lc4OKBv9HW6o-uG4vzltlj0kEs8grIL8v7KNK1xjOcAE3Gr6smAvzn3SdJ1Pibjfnz8mnGefzLdWOb0O_Ju7my5ao9S40hrG0eR_dr_DkL99JXa" />
+                <span class="font-label-sm text-label-sm text-on-surface">馬克 (Marc Thorne)</span>
+              </div>
+              <div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+                <span class="material-symbols-outlined text-[15px]">headphones</span> 8,700
+              </div>
+            </div>
+          </div>
+          <!-- Track Card 5 -->
+          <div
+            class="audio-card group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+            data-category="breathwork" data-duration="short" data-img="placeholder"
+            data-instructor="陳博士 (Dr. Tara Chen)" data-length="8 分鐘" data-title="心率變異度 4-7-8 呼吸法">
+            <div>
+              <!-- Thumbnail Container -->
+              <div class="relative aspect-[16/10] overflow-hidden bg-surface-container">
+                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="平靜泉水泛起漣漪，漂浮著尤加利葉，淡鼠尾草綠與大地色系。"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDs_qxmMnUv9pjIiiTue0SZxbbKn9czRX6gy_cD9p3z7nV-funmhhfDh4rv2Nu3IGiHddBjXiOfl1_A_G_m3feu83pTlyksI6ph2z9rG9fFmKMzm_X3oItMATkTOtTnszygPkbCY7Hnn7Rr0bEfT0SOHNY7dqPplAsagM1BEmIggpo0eNIWty12x-yoBYaioLUUBmsO_p2dSTGCGJzBfDTe7moJ7iwWuYHse-Ke6snx" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent"></div>
+                <div class="absolute top-3 left-3 flex gap-2">
+                  <span
+                    class="px-2.5 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold">呼吸法</span>
+                  <span
+                    class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">HRV
+                    協調方案</span>
+                </div>
+                <button
+                  class="bookmark-btn absolute top-3 right-3 p-1.5 rounded-full bg-surface-container-lowest/80 text-on-surface-variant hover:text-secondary backdrop-blur-sm transition-colors"
+                  title="典藏">
+                  <span class="material-symbols-outlined text-[18px]">bookmark</span>
+                </button>
+                <span
+                  class="absolute bottom-3 right-3 px-2 py-0.5 rounded-md bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-label-sm backdrop-blur-sm flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[14px]">timer</span> 8 分鐘
+                </span>
+                <button
+                  class="track-play-btn absolute bottom-3 left-3 w-10 h-10 rounded-full bg-primary text-on-primary hover:bg-surface-tint flex items-center justify-center shadow-md active:scale-95 transition-all">
+                  <span class="material-symbols-outlined text-[20px]"
+                    style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                </button>
+              </div>
+              <div class="p-5">
+                <h3
+                  class="font-headline-sm text-headline-sm text-primary group-hover:text-surface-tint transition-colors mb-2">
+                  心率變異度 4-7-8 呼吸法</h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
+                  旨在提升迷走神經張力的節奏方案，同步呼吸間隔與心臟竇性心律，快速恢復生理自律平衡。</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-0 flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <img class="w-7 h-7 rounded-full object-cover" data-alt="Tara Chen 博士肖像，沉靜目光，溫暖自然光線與亞麻服飾。"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBX3-J6NGXEVRaiiXdTYC_zqGtk_pBbx1niKI9tmv6A5F7WjUbaOkFBazsKHnQm2j-lZ7wAd3CIhY9qcWqdYOcSsH3syPKhoGA8C6M1AYRK1SVnbsfXC2fLBVkJi4BlC8u5KQt4Mv_desH5XuRtxGYZ4nj4hWkPlNW0jYvIfotuE_USoD8A3ZlXDJ_O4AutNj8T2JQPDvKi-iSIG0EqJQRwhFEkzuZ-1QdoI8Ws_e8g" />
+                <span class="font-label-sm text-label-sm text-on-surface">陳博士 (Dr. Tara Chen)</span>
+              </div>
+              <div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+                <span class="material-symbols-outlined text-[15px]">headphones</span> 3.31 萬
+              </div>
+            </div>
+          </div>
+          <!-- Track Card 6 (Somatic Release) -->
+          <div
+            class="audio-card group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+            data-category="somatic" data-duration="medium" data-img="placeholder" data-instructor="朱利安 (Julian Vance)"
+            data-length="16 分鐘" data-title="腰肌與橫膈膜舒展">
+            <div>
+              <!-- Thumbnail Container -->
+              <div class="relative aspect-[16/10] overflow-hidden bg-surface-container">
+                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="柔軟曲線陶土雕塑靜置於有機毛毯上，溫暖沉靜的療癒美學。"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIKtbXqlD6rIq0n_WwpDWYimBN8Tm8-lAnjVu0ErAehIsQsBdeWj-GxdpTpOx5ggnXx1EiIyQVc2G_wR8OccwVhAcVFiU6V6WICrwl9NuG9tKkf5SsbEh9EY51DO1S4XRhvPvA9pyQhKrQr8yMMiE1nVJbaM_8Q7aIyBe8Hj4c9oBLFqK1jDjuJloZPftdt5kiEQ1ZBFrxTQpEqyFkCPVoEwd2ua9kS8nehaU8w_O5" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent"></div>
+                <div class="absolute top-3 left-3 flex gap-2">
+                  <span
+                    class="px-2.5 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold">體感釋放</span>
+                  <span
+                    class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">筋膜深層舒緩</span>
+                </div>
+                <button
+                  class="bookmark-btn absolute top-3 right-3 p-1.5 rounded-full bg-surface-container-lowest/80 text-on-surface-variant hover:text-secondary backdrop-blur-sm transition-colors"
+                  title="典藏">
+                  <span class="material-symbols-outlined text-[18px]">bookmark</span>
+                </button>
+                <span
+                  class="absolute bottom-3 right-3 px-2 py-0.5 rounded-md bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-label-sm backdrop-blur-sm flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[14px]">timer</span> 16 分鐘
+                </span>
+                <button
+                  class="track-play-btn absolute bottom-3 left-3 w-10 h-10 rounded-full bg-primary text-on-primary hover:bg-surface-tint flex items-center justify-center shadow-md active:scale-95 transition-all">
+                  <span class="material-symbols-outlined text-[20px]"
+                    style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                </button>
+              </div>
+              <div class="p-5">
+                <h3
+                  class="font-headline-sm text-headline-sm text-primary group-hover:text-surface-tint transition-colors mb-2">
+                  腰肌與橫膈膜舒展</h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mb-4">
+                  溫和的結構性放鬆姿態結合低頻共振哼鳴，釋放深層緊繃的骨盆與腹腔情緒防禦張力。</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-0 flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <img class="w-7 h-7 rounded-full object-cover" data-alt="Julian Vance 導師肖像，晨光微曦與大地色背景。"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWC9a3tAO8_aOF1xX8LWwtKeUh1Zlsesnhpe202zUogqfcZ1bQ2YTFuQvIYENGU9yKtEoxzHNqOAEHmF4X8z8voozeBneci9-NT8cHQjSDokFoL-yT1oU-IKRN_JzVM5IgHvMvSux5MAO9BJr1JOiYk5IWqw31a9lFNGC-KQHUO6LUgvSwhJElwuUMVyd8bK7W9NrnOwihYEL-gk9le0-0n2_KCBG7BzRe-qzGFHEj" />
+                <span class="font-label-sm text-label-sm text-on-surface">朱利安 (Julian K. Vance)</span>
+              </div>
+              <div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+                <span class="material-symbols-outlined text-[15px]">headphones</span> 1.56 萬
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Editorial Quote / Contemplative Break -->
+        <div
+          class="p-8 md:p-12 rounded-xl bg-surface-container-high text-primary flex flex-col md:flex-row items-center gap-8 mb-16">
+          <div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[32px] text-secondary">format_quote</span>
+          </div>
+          <div class="space-y-2">
+            <p class="font-headline-md text-headline-md italic leading-snug">
+              「呼吸是人體生理機制中，唯一能完全經由自覺意識調控的自律功能。當我們改變呼吸的韻律，便是在重塑整個神經系統。」
+            </p>
+            <p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">— 陳博士 (Dr. Tara
+              Chen)，Aura 科學顧問研究員</p>
+          </div>
+        </div>
+      </div>
+      <!-- 4. Persistent Sticky Audio Player Bar at bottom -->
+      <div
+        class="fixed bottom-0 left-0 right-0 z-40 bg-surface/95 backdrop-blur-xl shadow-[0_-8px_24px_rgba(20,30,26,0.08)] py-3 px-margin-mobile md:px-margin transition-all duration-300"
+        id="sticky-audio-bar">
+        <div class="max-w-[1320px] mx-auto flex flex-col md:flex-row items-center justify-between gap-3">
+          <!-- Current Session Info & Artwork -->
+          <div class="flex items-center gap-3.5 w-full md:w-1/4 shrink-0 min-w-0">
+            <div class="relative w-12 h-12 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+              <img class="w-full h-full object-cover" data-alt="水面波紋倒映柔和光線，靜謐氛圍。" id="player-art"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_w57sXSk_gBFn9bqd4K5uJ7vIopUqmpnHRmK2NbEjbsHsgS4nRKG1diz9ULRcjt9SJIGf2Sxqiwt-EcuFWUTv05wn5IAdzZ4N1Pt2rOWL6hRTgcTuQKeadawcMpZku8ZCICtsFcbL30ODm90QNKVayvSKEp4b6NTTlxGG_a-9Y_DxdPgjcsstoJ0e1aL83b84t34Jz7Mo4xNg1lJ9bdRJ8j2Bi79-zIHBnlU4tJZI" />
+              <span class="absolute bottom-1 right-1 w-2 h-2 rounded-full bg-secondary"></span>
+            </div>
+            <div class="min-w-0 flex-1">
+              <p class="font-label-lg text-label-lg text-primary truncate font-semibold" id="player-title">
+                夜間迷走神經重置與松果體放鬆</p>
+              <p class="font-body-sm text-body-sm text-on-surface-variant truncate" id="player-subtitle">陳博士 (Dr. Tara
+                Chen) • <span class="text-secondary font-medium" id="player-ambient-label">雪松微雨</span></p>
+            </div>
+            <button class="p-1.5 rounded-full text-outline hover:text-secondary transition-colors" id="player-fav-btn"
+              title="加入收藏">
+              <span class="material-symbols-outlined text-[20px]">favorite_border</span>
+            </button>
+          </div>
+          <!-- Scrubber, Play Controls, and Duration -->
+          <div class="flex flex-col items-center w-full md:w-2/4 max-w-xl">
+            <div class="flex items-center gap-4 mb-1">
+              <button class="text-outline hover:text-primary transition-colors p-1" id="skip-back-btn" title="倒轉 10 秒">
+                <span class="material-symbols-outlined text-[20px]">replay_10</span>
+              </button>
+              <button
+                class="w-10 h-10 rounded-full bg-primary text-on-primary hover:bg-surface-tint flex items-center justify-center shadow-sm active:scale-95 transition-all"
+                id="master-play-pause-btn" title="播放 / 暫停">
+                <span class="material-symbols-outlined text-[24px]" id="master-play-icon"
+                  style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+              </button>
+              <button class="text-outline hover:text-primary transition-colors p-1" id="skip-forward-btn"
+                title="快轉 10 秒">
+                <span class="material-symbols-outlined text-[20px]">forward_10</span>
+              </button>
+              <button
+                class="px-2 py-0.5 rounded text-on-surface-variant hover:text-primary font-label-sm text-label-sm bg-surface-container transition-colors"
+                id="speed-toggle-btn" title="播放倍速">
+                1.0x
+              </button>
+            </div>
+            <!-- Scrubber Progress Bar -->
+            <div class="w-full flex items-center gap-3">
+              <span class="font-label-sm text-label-sm text-outline tabular-nums" id="time-current">04:12</span>
+              <div
+                class="relative flex-1 h-1.5 bg-surface-container-high rounded-full overflow-hidden cursor-pointer group"
+                id="scrubber-bar">
+                <div
+                  class="absolute top-0 bottom-0 left-0 bg-secondary rounded-full w-[28%] group-hover:bg-secondary-container transition-all"
+                  id="scrubber-fill"></div>
+              </div>
+              <span class="font-label-sm text-label-sm text-outline tabular-nums" id="time-total">18:00</span>
+            </div>
+          </div>
+          <!-- Ambient Sound Mixer Slider & Audio Output Control -->
+          <div class="hidden lg:flex items-center justify-end gap-4 w-1/4">
+            <!-- Ambient sound volume mixer -->
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-outline text-[18px]" title="環境背景音量">nature</span>
+              <input class="w-20 accent-primary cursor-pointer h-1.5 bg-surface-container rounded-lg" max="100" min="0"
+                title="環境音量混合" type="range" value="65" />
+            </div>
+            <!-- Master volume -->
+            <div class="flex items-center gap-2">
+              <button class="text-on-surface-variant hover:text-primary" id="mute-btn" title="靜音">
+                <span class="material-symbols-outlined text-[20px]">volume_up</span>
+              </button>
+              <input class="w-24 accent-secondary cursor-pointer h-1.5 bg-surface-container rounded-lg" max="100"
+                min="0" title="主音量" type="range" value="85" />
+            </div>
+            <button class="p-1.5 rounded-full text-on-surface-variant hover:text-primary" title="隔空播放 / 投放音訊">
+              <span class="material-symbols-outlined text-[20px]">cast</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      (function initSanctuaryPlayer() {
+        // Master Player Elements
+        const playBtn = document.getElementById('master-play-pause-btn');
+        const playIcon = document.getElementById('master-play-icon');
+        const heroPlay = document.getElementById('play-hero-track');
+        const speedBtn = document.getElementById('speed-toggle-btn');
+        const favBtn = document.getElementById('player-fav-btn');
+        const playerTitle = document.getElementById('player-title');
+        const playerSub = document.getElementById('player-subtitle');
+        const playerAmbientLabel = document.getElementById('player-ambient-label');
+        const timeCurrent = document.getElementById('time-current');
+        const scrubberFill = document.getElementById('scrubber-fill');
+
+        let isPlaying = false;
+        let playTimer = null;
+        let currentSeconds = 252; // 04:12 start
+        const totalSeconds = 1080; // 18:00
+
+        function togglePlayback() {
+          isPlaying = !isPlaying;
+          if (isPlaying) {
+            playIcon.textContent = 'pause';
+            playTimer = setInterval(() => {
+              if (currentSeconds < totalSeconds) {
+                currentSeconds++;
+                const mins = Math.floor(currentSeconds / 60).toString().padStart(2, '0');
+                const secs = (currentSeconds % 60).toString().padStart(2, '0');
+                timeCurrent.textContent = `${mins}:${secs}`;
+                scrubberFill.style.width = `${(currentSeconds / totalSeconds) * 100}%`;
+              }
+            }, 1000);
+          } else {
+            playIcon.textContent = 'play_arrow';
+            clearInterval(playTimer);
+          }
+        }
+
+        if (playBtn) playBtn.addEventListener('click', togglePlayback);
+        if (heroPlay) {
+          heroPlay.addEventListener('click', () => {
+            playerTitle.textContent = "夜間迷走神經重置與松果體放鬆";
+            playerSub.innerHTML = '陳博士 (Dr. Tara Chen) • <span class="text-secondary font-medium">' + (document.querySelector('.ambient-pill.bg-primary-container')?.dataset.sound || '雪松微雨') + '</span>';
+            if (!isPlaying) togglePlayback();
+          });
+        }
+
+        // Playback Speed Toggle
+        const speeds = ['1.0x', '1.2x', '0.8x'];
+        let speedIndex = 0;
+        if (speedBtn) {
+          speedBtn.addEventListener('click', () => {
+            speedIndex = (speedIndex + 1) % speeds.length;
+            speedBtn.textContent = speeds[speedIndex];
+          });
+        }
+
+        // Favorite button
+        if (favBtn) {
+          favBtn.addEventListener('click', () => {
+            const icon = favBtn.querySelector('.material-symbols-outlined');
+            if (icon.textContent === 'favorite_border') {
+              icon.textContent = 'favorite';
+              icon.style.fontVariationSettings = "'FILL' 1";
+              favBtn.classList.add('text-secondary');
+            } else {
+              icon.textContent = 'favorite_border';
+              icon.style.fontVariationSettings = "'FILL' 0";
+              favBtn.classList.remove('text-secondary');
+            }
+          });
+        }
+
+        // Ambient Sound Pill Switcher
+        const ambientPills = document.querySelectorAll('.ambient-pill');
+        ambientPills.forEach(pill => {
+          pill.addEventListener('click', () => {
+            ambientPills.forEach(p => {
+              p.classList.remove('bg-primary-container', 'text-on-primary');
+              p.classList.add('bg-primary-container/60', 'text-surface-variant');
+            });
+            pill.classList.remove('bg-primary-container/60', 'text-surface-variant');
+            pill.classList.add('bg-primary-container', 'text-on-primary');
+            if (playerAmbientLabel) playerAmbientLabel.textContent = pill.dataset.sound;
+          });
+        });
+
+        // Track Grid Card Play Buttons
+        const trackPlayBtns = document.querySelectorAll('.track-play-btn');
+        trackPlayBtns.forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const card = btn.closest('.audio-card');
+            if (!card) return;
+            const title = card.dataset.title;
+            const instructor = card.dataset.instructor;
+            playerTitle.textContent = title;
+            playerSub.innerHTML = `${instructor} • <span class="text-secondary font-medium">原聲無損錄音</span>`;
+            currentSeconds = 0;
+            timeCurrent.textContent = "00:00";
+            scrubberFill.style.width = "0%";
+            if (!isPlaying) togglePlayback();
+          });
+        });
+
+        // Category Tabs Filter
+        const catButtons = document.querySelectorAll('.category-btn');
+        const audioCards = document.querySelectorAll('.audio-card');
+
+        catButtons.forEach(btn => {
+          btn.addEventListener('click', () => {
+            catButtons.forEach(b => {
+              b.classList.remove('bg-primary', 'text-on-primary');
+              b.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+            });
+            btn.classList.add('bg-primary', 'text-on-primary');
+            btn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+
+            const cat = btn.dataset.cat;
+            audioCards.forEach(card => {
+              if (cat === 'all' || card.dataset.category === cat) {
+                card.style.display = 'flex';
+              } else {
+                card.style.display = 'none';
+              }
+            });
+          });
+        });
+
+        // Duration filter pills
+        const durPills = document.querySelectorAll('.dur-pill');
+        durPills.forEach(pill => {
+          pill.addEventListener('click', () => {
+            durPills.forEach(p => {
+              p.classList.remove('bg-surface-container', 'text-primary', 'font-semibold');
+              p.classList.add('text-on-surface-variant');
+            });
+            pill.classList.add('bg-surface-container', 'text-primary', 'font-semibold');
+            pill.classList.remove('text-on-surface-variant');
+
+            const dur = pill.dataset.dur;
+            audioCards.forEach(card => {
+              if (dur === 'all' || card.dataset.duration === dur) {
+                card.style.display = 'flex';
+              } else {
+                card.style.display = 'none';
+              }
+            });
+          });
+        });
+
+        // Micro-Sanctuary Note Toggle
+        const reflectionBtn = document.getElementById('reflection-open-btn');
+        const reflectionPanel = document.getElementById('reflection-panel');
+        const reflectionClose = document.getElementById('reflection-close-btn');
+        const reflectionSave = document.getElementById('reflection-save-btn');
+        const reflectionText = document.getElementById('reflection-textarea');
+
+        if (reflectionBtn && reflectionPanel) {
+          reflectionBtn.addEventListener('click', () => {
+            reflectionPanel.classList.toggle('hidden');
+            if (!reflectionPanel.classList.contains('hidden') && reflectionText) {
+              reflectionText.focus();
+            }
+          });
+        }
+
+        if (reflectionClose && reflectionPanel) {
+          reflectionClose.addEventListener('click', () => {
+            reflectionPanel.classList.add('hidden');
+          });
+        }
+
+        if (reflectionSave && reflectionPanel) {
+          reflectionSave.addEventListener('click', () => {
+            if (reflectionText && reflectionText.value.trim() !== '') {
+              reflectionSave.textContent = '已成功儲存至靜修日誌 ✓';
+              setTimeout(() => {
+                reflectionPanel.classList.add('hidden');
+                reflectionSave.textContent = '儲存至靜修日誌';
+                reflectionText.value = '';
+              }, 1200);
+            } else {
+              reflectionPanel.classList.add('hidden');
+            }
+          });
+        }
+
+        // Card Bookmark Toggle
+        const bookmarks = document.querySelectorAll('.bookmark-btn');
+        bookmarks.forEach(b => {
+          b.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const icon = b.querySelector('.material-symbols-outlined');
+            if (icon.style.fontVariationSettings && icon.style.fontVariationSettings.includes("'FILL' 1")) {
+              icon.style.fontVariationSettings = "'FILL' 0";
+              b.classList.remove('text-secondary');
+            } else {
+              icon.style.fontVariationSettings = "'FILL' 1";
+              b.classList.add('text-secondary');
+            }
+          });
+        });
+
+      })();
+    </script>
+  </main>
+  <footer class="w-full bg-surface-container-low mt-space-xl shadow-[0_-1px_12px_rgba(0,0,0,0.02)]">
+    <div class="max-w-[1320px] mx-auto px-margin-mobile md:px-margin pt-space-xl pb-space-lg">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter mb-space-xl">
+        <div class="lg:col-span-5 space-y-space-md">
+          <div class="flex items-center gap-space-md"><img alt="Aura Wellness Logo" class="h-7 w-auto object-contain"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKzUBRReimlAYfvGFderalpL8_74ovo9uUBTuZkXECCFx7WvlObTn_ojKnmyGj2U5Y1ZoSbS2fhGDzEUIRmwaysI3VHJoT83Td8BMpKN3AaA1XfQgxdUdSAfhJdXOYq84KG-2nKyo-HidXGyjvGmiMrzDmvM81i9NM9LG0Upn6u3UlvUsEVnN2C-RtKR-wb21AUIr6yMAMhDt8v_ZeJQCZGmEUw5eJfiT-Zk31zYr4" /><span
+              class="font-headline-sm text-headline-sm text-primary">AURA</span></div>
+          <p class="font-body-md text-body-md text-on-surface-variant max-w-md">專注於慢活生活、植物滋養與長壽復原藝術的心靈數位靜修之所。</p>
+          <div class="pt-space-xs">
+            <h4 class="font-headline-sm text-headline-sm text-primary mb-2">每週正念晨報</h4>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">在週日清晨接收精選整體健康文章、沉思食譜與舒緩心靈聲波。</p>
+            <form class="flex flex-col sm:flex-row gap-space-xs max-w-md" onsubmit="event.preventDefault();"><input
+                class="flex-1 px-4 py-2.5 rounded-lg bg-surface-container-lowest font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none shadow-[0_1px_4px_rgba(0,0,0,0.03)]"
+                placeholder="輸入您的電子郵件地址" type="email" /><button
+                class="px-space-md py-2.5 rounded-lg bg-primary font-label-lg text-label-lg text-on-primary hover:bg-surface-tint transition-all whitespace-nowrap"
+                type="submit">立即訂閱</button></form>
+          </div>
+        </div>
+        <div class="lg:col-span-7 grid grid-cols-2 md:grid-cols-3 gap-gutter">
+          <div class="space-y-space-sm">
+            <h5 class="font-label-lg text-label-lg uppercase tracking-wider text-primary">編輯索引</h5>
+            <ul class="space-y-2">
+              <li
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
+                正念靜心儀式</li>
+              <li
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
+                整體植物營養</li>
+              <li
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
+                體感律動練習</li>
+              <li
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
+                晝夜節律睡眠</li>
+              <li
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
+                長壽生活科學</li>
+            </ul>
+          </div>
+          <div class="space-y-space-sm">
+            <h5 class="font-label-lg text-label-lg uppercase tracking-wider text-primary">音頻與導引指南</h5>
+            <ul class="space-y-2">
+              <li
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
+                雙耳節奏聲波浴</li>
+              <li
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
+                Aura 播客節目</li>
+              <li
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
+                四季實踐手冊</li>
+              <li
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
+                靜心省思日誌</li>
+              <li
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
+                深層修復音頻</li>
+            </ul>
+          </div>
+          <div class="space-y-space-sm">
+            <h5 class="font-label-lg text-label-lg uppercase tracking-wider text-primary">顧問與媒體</h5>
+            <ul class="space-y-2">
+              <li
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
+                編輯顧問委員會</li>
+              <li
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
+                臨床科學審查標準</li>
+              <li
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
+                實體紙本刊物 第四輯</li>
+              <li
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
+                倫理實踐宣言</li>
+              <li
+                class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">
+                讀者反饋與洽詢</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div
+        class="p-space-md rounded-xl bg-surface-container mb-space-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+        <div class="flex items-center gap-space-sm"><span
+            class="material-symbols-outlined text-primary text-[28px]">verified</span>
+          <div>
+            <p class="font-label-lg text-label-lg text-primary">經編輯顧問審核認證</p>
+            <p class="font-body-sm text-body-sm text-on-surface-variant">所有臨床洞察、草本專題與身心修復指南，均由認證功能醫學專家與專業治療師進行同行評審。</p>
+          </div>
+        </div><a
+          class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-secondary hover:text-on-secondary-container transition-colors shrink-0"
+          data-path="audio-and-guides" href="#"><span>收聽 Aura 播客精選</span><span
+            class="material-symbols-outlined text-[16px]">podcasts</span></a>
+      </div>
+      <div
+        class="flex flex-col sm:flex-row items-center justify-between pt-space-md text-on-surface-variant font-label-sm text-label-sm gap-space-sm">
+        <p>© 2025 Aura Wellness 雜誌。用心編撰。版權所有。</p>
+        <div class="flex items-center gap-space-md"><a class="hover:text-on-surface transition-colors"
+            href="#">隱私權政策</a><a class="hover:text-on-surface transition-colors" href="#">服務條款</a><a
+            class="hover:text-on-surface transition-colors" href="#">無障礙聲明</a></div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
